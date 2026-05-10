@@ -1,0 +1,615 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dotnet\\library management system\\Library management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\repos\\salerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\salerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\repos\\borrowrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\borrowrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\borrow\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\borrow\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\repos\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\bookrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\services\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\borrowservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\sale\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\sale\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\ef\\tables\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\services\\saleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\saleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\mappers\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\mappers\\mapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\dtos\\saledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\saledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\ef\\tables\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\dtos\\borrowdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\borrowdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\authfilters\\adminaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\authfilters\\adminaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|d:\\dotnet\\library management system\\library management\\dal\\repos\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7B93D7BD-7626-4385-B99A-8C72B43031B1}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\authfilters\\logged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\authfilters\\logged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\library management.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\library management.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|d:\\dotnet\\library management system\\library management\\library management\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C5D72BB-46ED-4D1E-9267-503F6CA192F4}|Library management\\Library management.csproj|solutionrelative:library management\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|d:\\dotnet\\library management system\\library management\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1123D364-380C-460E-B263-06A7C546EBE1}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Sale\\Index.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Sale\\Index.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Sale\\Index.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Sale\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T14:48:24.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaleRepo.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\SaleRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\SaleRepo.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\SaleRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\SaleRepo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T14:16:18.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "Library management\\Controllers\\BorrowController.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\BorrowController.cs",
+              "RelativeToolTip": "Library management\\Controllers\\BorrowController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T10:13:08.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\EF\\Tables\\Book.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Book.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\EF\\Tables\\Book.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Book.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:06:29.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwC8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T12:08:30.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BorrowRepo.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\BorrowRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\BorrowRepo.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\BorrowRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\BorrowRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T10:06:40.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BorrowService.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\BorrowService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\BorrowService.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\BorrowService.cs",
+              "RelativeToolTip": "BLL\\Services\\BorrowService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA8wCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T10:07:12.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Borrow\\History.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Borrow\\History.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Borrow\\History.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Borrow\\History.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T10:14:25.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookRepo.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\BookRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\BookRepo.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\BookRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\BookRepo.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:04:23.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SaleService.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\SaleService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\SaleService.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\SaleService.cs",
+              "RelativeToolTip": "BLL\\Services\\SaleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T14:16:59.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SaleController.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\SaleController.cs",
+              "RelativeDocumentMoniker": "Library management\\Controllers\\SaleController.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\SaleController.cs",
+              "RelativeToolTip": "Library management\\Controllers\\SaleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T14:17:44.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAADMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T19:12:25.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SaleDTO.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\SaleDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\SaleDTO.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\SaleDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\SaleDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T14:14:49.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BookDTO.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\BookDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\BookDTO.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\BookDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\BookDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:20:44.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\UserRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UserRepo.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\UserRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UserRepo.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:12:37.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Library management\\Controllers\\BookController.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Library management\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:05:39.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Book\\Create.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Book\\Create.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Book\\Create.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Book\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T19:13:05.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MapperProfile.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\Mappers\\MapperProfile.cs",
+              "RelativeDocumentMoniker": "BLL\\Mappers\\MapperProfile.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\Mappers\\MapperProfile.cs",
+              "RelativeToolTip": "BLL\\Mappers\\MapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:24:02.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Book\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Book\\Edit.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Book\\Edit.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Book\\Edit.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwDQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T19:14:48.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BorrowDTO.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\BorrowDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\BorrowDTO.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\BorrowDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\BorrowDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T09:59:53.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Library management\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Library management\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:40:37.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AdminAccess.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\AuthFilters\\AdminAccess.cs",
+              "RelativeDocumentMoniker": "Library management\\AuthFilters\\AdminAccess.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\AuthFilters\\AdminAccess.cs",
+              "RelativeToolTip": "Library management\\AuthFilters\\AdminAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T09:57:36.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Program.cs",
+              "RelativeDocumentMoniker": "Library management\\Program.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Program.cs",
+              "RelativeToolTip": "Library management\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T16:30:19.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\EF\\Tables\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\BorrowRecord.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\EF\\Tables\\BorrowRecord.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\BorrowRecord.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T17:19:49.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AuthService.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\AuthService.cs",
+              "RelativeToolTip": "BLL\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:13:35.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T19:41:40.546Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\BookService.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\Services\\BookService.cs",
+              "RelativeToolTip": "BLL\\Services\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T18:42:47.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "Library management\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "Library management\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T20:14:34.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\LoginDTO.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:36:12.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\RegisterDTO.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\DTOs\\RegisterDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T20:10:58.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Logged.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\AuthFilters\\Logged.cs",
+              "RelativeDocumentMoniker": "Library management\\AuthFilters\\Logged.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\AuthFilters\\Logged.cs",
+              "RelativeToolTip": "Library management\\AuthFilters\\Logged.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T19:53:04.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\IRepo.cs",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\DAL\\Repos\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T13:28:45.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Library management",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\Library management.csproj",
+              "RelativeDocumentMoniker": "Library management\\Library management.csproj",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\Library management.csproj",
+              "RelativeToolTip": "Library management\\Library management.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-09T06:23:03.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\Library management\\appsettings.json",
+              "RelativeDocumentMoniker": "Library management\\appsettings.json",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\Library management\\appsettings.json",
+              "RelativeToolTip": "Library management\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T09:51:10.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BLL",
+              "DocumentMoniker": "D:\\dotnet\\library management system\\Library management\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "D:\\dotnet\\library management system\\Library management\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-09T06:16:58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

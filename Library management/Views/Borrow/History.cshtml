@@ -1,0 +1,34 @@
+﻿@model List<BLL.DTOs.BorrowDTO>
+
+<h2>Borrow History</h2>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <th>User Id</th>
+        <th>Book Id</th>
+        <th>Borrow Date</th>
+       
+        <th>Status</th>
+        <th>Return status</th>
+
+       
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Id</td>
+            <td>@item.UserId</td>
+            <td>@item.BookId</td>
+            <td>@item.BorrowDate</td>
+            
+            <td>@item.Status</td>
+            <td>
+                <span class="text-primary">
+                    Return After 5 Days
+                </span>
+            </td>
+        </tr>
+    }
+</table>
